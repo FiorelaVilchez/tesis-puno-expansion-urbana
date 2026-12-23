@@ -1,0 +1,28 @@
+archivo,variable,descripcion,tipo,unidad,valores_permitidos,codigo_faltante
+superficie_por_clase.csv,anio,Anio del corte de clasificacion,entero,anio,"2000, 2005, 2010, 2015, 2020, 2025, 2026",sin faltantes
+superficie_por_clase.csv,urbano_ha,Area clasificada como urbano,decimal,ha,>= 0,celda vacia
+superficie_por_clase.csv,vegetacion_ha,Area clasificada como vegetacion,decimal,ha,>= 0,celda vacia
+superficie_por_clase.csv,agua_ha,Area clasificada como agua,decimal,ha,>= 0,celda vacia
+superficie_por_clase.csv,suelo_ha,Area clasificada como suelo,decimal,ha,>= 0,celda vacia
+superficie_por_clase.csv,con_dato_ha,Area del buffer de 5 km con dato valido; suma de las cuatro clases,decimal,ha,29713.84 en todos los cortes,celda vacia
+franja_riberena_ndvi_2000_2026.csv,anio,Anio del compuesto de epoca seca,decimal (entero escrito como 2000.0),anio,2000 a 2026,sin faltantes
+franja_riberena_ndvi_2000_2026.csv,escenas,Escenas Landsat usadas en el compuesto del anio,entero,escenas,>= 0,celda vacia
+franja_riberena_ndvi_2000_2026.csv,px_validos,Pixeles secos (NDWI <= 0) con dato en la franja de 500 m,entero,pixeles de 30 m,>= 0,celda vacia
+franja_riberena_ndvi_2000_2026.csv,ndvi_medio,NDVI medio de los pixeles secos de la franja,decimal,adimensional,-1 a 1,celda vacia
+franja_riberena_ndvi_2000_2026.csv,frac_vegetada,"Fraccion de pixeles secos con NDVI > 0,3",decimal,fraccion,0 a 1,celda vacia
+franja_riberena_ndvi_2000_2026.csv,frac_agua,Fraccion de pixeles de la franja con NDWI > 0,decimal,fraccion,0 a 1,celda vacia
+ghsl_construido.csv,anio,Anio del corte de GHSL,entero,anio,"2000, 2005, 2010, 2015, 2020, 2025",2026 no existe en la fuente: no hay fila
+ghsl_construido.csv,ghsl_ha,Superficie construida de GHS-BUILT-S R2023A dentro del buffer,decimal,ha,>= 0,no hay fila
+dahiti_181.csv,datetime,Fecha y hora de la observacion altimetrica,fecha-hora,UTC (segun DAHITI),2002-07-01 a 2026-11-30,sin faltantes
+dahiti_181.csv,wse,Elevacion de la superficie del agua del lago Titicaca (DAHITI id 181),decimal,m,aprox. 3808 a 3811,sin faltantes
+dahiti_181.csv,wse_u,Incertidumbre de la elevacion,decimal,m,>= 0,sin faltantes
+control_escenas_cobertura.csv,anio,Anio del compuesto,decimal,anio,2000 a 2026,sin faltantes
+control_escenas_cobertura.csv,escenas,Escenas del anio,entero,escenas,>= 0,sin faltantes
+control_escenas_cobertura.csv,fraccion_con_dato,Fraccion del area de estudio con dato en el compuesto,decimal,fraccion,0 a 1,sin faltantes
+datos/procesados/B5_datos_procesados.csv,variable,Nombre de la variable en formato largo,texto,sin unidad,"urbano_ha, vegetacion_ha, agua_ha, suelo_ha, ghsl_construido_ha, ndvi_medio, frac_vegetada, frac_agua, nivel_lago_m",sin faltantes
+datos/procesados/B5_datos_procesados.csv,anio,Anio de la observacion,entero,anio,2000 a 2026,sin faltantes
+datos/procesados/B5_datos_procesados.csv,valor,Valor de la variable,decimal,segun columna unidad,segun variable,sin faltantes
+datos/procesados/B5_datos_procesados.csv,unidad,Unidad del valor,texto,sin unidad,"ha, adimensional, fraccion, m s.n.m.",sin faltantes
+datos/procesados/B5_datos_procesados.csv,fuente,Origen de la variable,texto,sin unidad,texto libre,sin faltantes
+datos/procesados/B5_datos_procesados.csv,bandera,Marca de anomalia,texto,sin unidad,"ok, marcado",sin faltantes
+datos/procesados/B5_datos_procesados.csv,motivo,Regla que motivo la marca,texto,sin unidad,texto libre,cadena vacia si bandera = ok

@@ -1,0 +1,10 @@
+analisis,n,periodo,tau_kendall,p,pendiente_theil_sen,ic95_inf,ic95_sup,cambio_total_estimado,unidad_pendiente,shapiro_p_residuos,autocorrelacion_lag1_residuos,familia,rho_spearman,magnitud
+area urbana clasificada,7,2000-2026,0.7143,0.0302,34.4838,15.5609,62.8681,896.5791,ha/anio,0.1809,-0.4548,tendencia,,
+area construida GHSL,6,2000-2025,1.0,0.0028,9.3394,4.806,11.4051,233.4842,ha/anio,0.477,0.2826,tendencia,,
+nivel del lago,25,2002-2026,-0.7467,0.0,-0.0776,-0.1034,-0.0619,-1.8622,m/anio,0.3673,0.5029,tendencia,,
+NDVI medio de la franja,27,2000-2026,0.0541,0.7101,0.0005,-0.0021,0.0034,0.0133,indice/anio,0.0223,0.1513,tendencia,,
+fraccion vegetada de la franja,27,2000-2026,0.0427,0.7726,0.003,-0.0089,0.0141,0.0777,fraccion/anio,0.5801,0.1752,tendencia,,
+NDVI vs nivel (valores anuales),25,,,0.693,,-0.353,0.4942,,,,,asociacion,0.0831,pequena
+fraccion vegetada vs nivel (valores anuales),25,,,0.5753,,-0.3117,0.5172,,,,,asociacion,0.1177,pequena
+cambio de NDVI vs cambio de nivel,24,,,0.0003,,0.3753,0.8688,,,,,asociacion,0.6765,grande
+cambio de fraccion vegetada vs cambio de nivel,24,,,0.0008,,0.3274,0.8404,,,,,asociacion,0.6391,grande

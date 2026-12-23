@@ -1,0 +1,3 @@
+figura,script,dato_procesado,resultado_intermedio,dato_crudo
+B6_fig1.png,B6_generar_figuras.py,datos/procesados/B5_datos_procesados.csv,B5_resultados.csv (familia asociacion),datos/crudos/franja_riberena_ndvi_2000_2026.csv; datos/crudos/dahiti_181.csv
+B6_fig2.png,B6_generar_figuras.py,datos/procesados/datos_anuales_ancho.csv,,datos/crudos/franja_riberena_ndvi_2000_2026.csv; datos/crudos/dahiti_181.csv

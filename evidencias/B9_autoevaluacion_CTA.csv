@@ -1,0 +1,9 @@
+eje,nombre_asumido,estado,evidencia,observacion
+E1,Pregunta y objetivos,Íntegro,README.md; evidencias/B4_diseno_experimental.md,Objetivos e hipótesis definidos
+E2,Antecedentes,Parcial,evidencias/B1_matriz_antecedentes.csv; evidencias/B1_estado_del_arte.md,Faltan la captura de verificación en vivo y las ecuaciones de las semanas 3 y 4
+E3,Datos y ética,Parcial,evidencias/B3_hashes_crudos.txt; evidencias/B3_plan_proteccion_datos.md,Faltan dos exportaciones finales y la fecha exacta de descarga
+E4,Instrumento y protocolo,Parcial,evidencias/B2_validez_confiabilidad.md; evidencias/B4_exactitud_transcrita.csv,Sin muestra ciega ni captura de consola
+E5,Procesamiento,Íntegro,evidencias/B5_preparar_analizar.py; evidencias/B5_bitacora.csv,Reglas de anomalía declaradas antes del análisis
+E6,Análisis,Íntegro,evidencias/B5_resultados.csv; evidencias/B5_sensibilidad.csv,Reproducido en entorno limpio
+E7,Visualización y discusión,Íntegro,evidencias/B6_fig1.png; evidencias/B7_discusion_conclusiones.md,Interpretación separa lo observado de lo inferido
+E8,Informe y reproducibilidad,Parcial,evidencias/B8_resumen_abstract.md; README.md,Sin DOI ni licencia de datos confirmada; la clasificación en GEE no se reproduce sin cuenta

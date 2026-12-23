@@ -1,0 +1,9 @@
+paso,regla,registros_afectados,justificacion
+lectura,"Se leen solo archivos de datos/crudos/, sin modificarlos",573,Los datos crudos no se editan; toda correccion ocurre en datos/procesados/
+anomalias,"Franja: anios con menos de 15 escenas se marcan, no se borran",9,La mediana se apoya en pocas observaciones; la regla se fijo antes de ver los resultados
+anomalias,"Nivel: anios con menos de 9 meses se marcan, no se borran",5,El promedio anual de un anio incompleto es sensible a la estacionalidad del lago
+anomalias,ndvi_medio: z robusto MAD > 3.5,1,"Criterio resistente a valores extremos; se marca para la sensibilidad, no se excluye"
+anomalias,frac_vegetada: z robusto MAD > 3.5,0,"Criterio resistente a valores extremos; se marca para la sensibilidad, no se excluye"
+anomalias,Observaciones DAHITI con incertidumbre > 0.05 m,1,Se cuentan como referencia; se conservan porque el promedio mensual las atenua
+exclusiones,Nivel anual limitado a 2002-2026,0,Periodo cubierto por DAHITI para este lago
+formato,Dataset ordenado en formato largo (tidy): una fila por variable y anio,140,Facilita filtrar y agrupar sin reestructurar
