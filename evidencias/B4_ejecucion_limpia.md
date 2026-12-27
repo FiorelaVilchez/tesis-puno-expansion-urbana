@@ -1,6 +1,6 @@
 # Ejecución en entorno limpio
 
-Fecha: 2026-12-23. Commit probado: 824fbd0.
+Fecha: 2026-12-27. Commit probado: 9ddf681 (datos del 24-12-2026).
 
 ## Procedimiento
 
@@ -17,7 +17,7 @@ Entorno: Python 3.13.18, numpy 2.5.3, pandas 3.0.5, scipy 1.18.1, matplotlib 3.1
 
 ## Qué se ejecutó
 
-- B5_preparar_analizar.py: terminó sin errores y escribió B5_datos_procesados.csv, B5_bitacora.csv, B5_superficies.csv, B5_resultados.csv, B5_sensibilidad.csv y B4_resultados_brutos.csv.
+- B5_preparar_analizar.py: terminó sin errores y escribió B5_datos_procesados.csv, B5_bitacora.csv, B5_superficies.csv, B5_transiciones.csv, B5_escenas_por_sensor.csv, B5_resultados.csv, B5_sensibilidad.csv y B4_resultados_brutos.csv.
 - B6_generar_figuras.py: terminó sin errores y escribió B6_fig1.png y B6_fig2.png.
 
 ## Qué se comparó
@@ -29,4 +29,4 @@ Entorno: Python 3.13.18, numpy 2.5.3, pandas 3.0.5, scipy 1.18.1, matplotlib 3.1
 ## Qué no se pudo ejecutar
 
 - codigo/clasificacion_gee.js necesita una cuenta de Google Earth Engine y no se corrió en esta prueba. La reproducibilidad demostrada cubre desde las exportaciones en datos/crudos/ hasta las tablas y figuras, no la clasificación.
-- Faltan en datos/crudos/ las exportaciones finales de urbano en la franja y el anillo y de transiciones a urbano (véase B3_ficha_recoleccion.md); los resultados que dependen de ellas no se calculan en este repositorio.
+- La lista de escenas, los puntos de muestreo y el área de estudio están en datos/crudos/ como evidencia, pero la clasificación que los usa se ejecutó en GEE; las exactitudes se documentan con las capturas B4_consola_gee_*.png y no se recalculan aquí.
