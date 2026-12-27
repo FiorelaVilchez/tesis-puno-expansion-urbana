@@ -2,6 +2,10 @@ analisis,decision,n,estimacion,ic95_inf,ic95_sup,p,conclusion_cambia
 area urbana clasificada,base (todos los datos),7,34.4838,15.5609,62.8681,0.0302,no
 area urbana clasificada,sin el corte 2026,6,38.499,-10.2394,66.3119,0.0556,si
 area urbana clasificada,sin 2015 ni 2025 (cortes con descenso),5,46.4408,-19.0086,66.3119,0.0833,si
+area urbana en la franja de 500 m,base (todos los datos),7,2.7614,1.0755,3.6469,0.0028,no
+area urbana en la franja de 500 m,sin el corte 2026,6,2.6834,0.064,5.5099,0.0167,no
+area urbana en el anillo de 500 a 1000 m,base (todos los datos),7,4.7409,3.8466,5.925,0.0028,no
+area urbana en el anillo de 500 a 1000 m,sin el corte 2026,6,5.1506,4.0791,7.2217,0.0028,no
 nivel del lago,base (todos los datos),25,-0.0776,-0.1034,-0.0619,0.0,no
 nivel del lago,solo anios con 9 o mas meses,20,-0.0719,-0.1014,-0.0415,0.0,no
 cambio de NDVI vs cambio de nivel,base (todos los datos),24,0.6765,0.3753,0.8688,0.0003,no

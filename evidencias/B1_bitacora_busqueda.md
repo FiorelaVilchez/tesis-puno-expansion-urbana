@@ -20,3 +20,7 @@ PRISMA 2020 (Page et al., 2021) para el tamizaje y ProKnow-C (Ensslin et al., 20
 ## Pendiente
 
 - Pegar las ecuaciones booleanas originales (palabras clave en ingles y espanol, operadores, filtros de anio y tipo de documento), las bases consultadas (Scopus, Web of Science u otras) y las fechas, junto con el numero de registros por fase PRISMA.
+
+## Verificacion en vivo (2026-12-27)
+
+La estudiante abrio en su navegador las paginas del editor de Amini et al. (2022), Baltodano et al. (2022) y Sharma y Khanal (2024), con DOI https://doi.org/10.3390/rs14112654, https://doi.org/10.3390/w14071021 y https://doi.org/10.3390/land13122232. En las tres, el titulo, los autores, la revista y el DOI coinciden con la matriz. La captura con fecha y hora esta en B1_verificacion.png.

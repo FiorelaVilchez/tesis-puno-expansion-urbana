@@ -1,8 +1,11 @@
-corte_o_modelo,exactitud_global,kappa,origen
-2000,0.909,0.877,transcrito de la consola de GEE; falta adjuntar captura
-2005,0.976,0.966,transcrito de la consola de GEE; falta adjuntar captura
-2010,0.953,0.937,transcrito de la consola de GEE; falta adjuntar captura
-2015,0.962,0.948,transcrito de la consola de GEE; falta adjuntar captura
-2020,0.955,0.938,transcrito de la consola de GEE; falta adjuntar captura
-2025,0.903,0.869,transcrito de la consola de GEE; falta adjuntar captura
-era OLI conjunta 2015-2025,0.93,0.905,transcrito de la consola de GEE; falta adjuntar captura
+corte_o_modelo,exactitud_global,kappa,puntos_validacion,captura_de_consola
+2000,0.909,0.877,44,B4_consola_gee_2.png
+2005,0.976,0.966,41,B4_consola_gee_2.png y B4_consola_gee_3.png
+2010,0.953,0.937,43,B4_consola_gee_3.png
+2015 (modelo de la era OLI),0.962,0.948,,B4_consola_gee_1.png
+2020 (modelo de la era OLI),0.955,0.938,,B4_consola_gee_1.png
+2025 (modelo de la era OLI),0.903,0.869,,B4_consola_gee_1.png
+era OLI conjunta 2015-2025,0.93,0.905,298,B4_consola_gee_1.png
+"2025 solo, Random Forest (comparacion)",0.877,0.835,154,B4_consola_gee_4.png
+"2025 solo, CART (comparacion)",0.877,0.835,154,B4_consola_gee_4.png
+"2025 solo, SVM (comparacion)",0.584,0.444,154,B4_consola_gee_4.png

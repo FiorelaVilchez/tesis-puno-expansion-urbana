@@ -6,4 +6,5 @@ anomalias,ndvi_medio: z robusto MAD > 3.5,1,"Criterio resistente a valores extre
 anomalias,frac_vegetada: z robusto MAD > 3.5,0,"Criterio resistente a valores extremos; se marca para la sensibilidad, no se excluye"
 anomalias,Observaciones DAHITI con incertidumbre > 0.05 m,1,Se cuentan como referencia; se conservan porque el promedio mensual las atenua
 exclusiones,Nivel anual limitado a 2002-2026,0,Periodo cubierto por DAHITI para este lago
-formato,Dataset ordenado en formato largo (tidy): una fila por variable y anio,140,Facilita filtrar y agrupar sin reestructurar
+formato,Dataset ordenado en formato largo (tidy): una fila por variable y anio,154,Facilita filtrar y agrupar sin reestructurar
+escenas,Conteo de escenas Landsat desde lista_escenas_landsat.csv,615,La tesis reporta 608 en la version del 19-12-2026; el catalogo de GEE devolvio 615 el 24-12-2026

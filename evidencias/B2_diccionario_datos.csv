@@ -19,6 +19,24 @@ dahiti_181.csv,wse_u,Incertidumbre de la elevacion,decimal,m,>= 0,sin faltantes
 control_escenas_cobertura.csv,anio,Anio del compuesto,decimal,anio,2000 a 2026,sin faltantes
 control_escenas_cobertura.csv,escenas,Escenas del anio,entero,escenas,>= 0,sin faltantes
 control_escenas_cobertura.csv,fraccion_con_dato,Fraccion del area de estudio con dato en el compuesto,decimal,fraccion,0 a 1,sin faltantes
+urbano_franja_anillo.csv,anio,Anio del corte de clasificacion,entero,anio,"2000, 2005, 2010, 2015, 2020, 2025, 2026",sin faltantes
+urbano_franja_anillo.csv,urbano_franja_ha,Area urbana dentro de la franja de 500 m desde la orilla,decimal,ha,>= 0,celda vacia
+urbano_franja_anillo.csv,urbano_anillo_ha,Area urbana en el anillo de 500 a 1000 m desde la orilla,decimal,ha,>= 0,celda vacia
+transiciones_a_urbano_franja.csv,system:index,Indice de la fila generado por GEE (una sola fila),texto,sin unidad,0,sin faltantes
+transiciones_a_urbano_franja.csv,vegetacion_a_urbano_ha,"Area de vegetacion que paso a urbano en la franja, 2000-2026",decimal,ha,>= 0,sin faltantes
+transiciones_a_urbano_franja.csv,suelo_a_urbano_ha,"Area de suelo que paso a urbano en la franja, 2000-2026",decimal,ha,>= 0,sin faltantes
+transiciones_a_urbano_franja.csv,agua_a_urbano_ha,"Area de agua que paso a urbano en la franja, 2000-2026",decimal,ha,>= 0,sin faltantes
+transiciones_a_urbano_franja.csv,.geo,Geometria vacia que agrega GEE,texto (GeoJSON),sin unidad,MultiPoint vacio,sin faltantes
+lista_escenas_landsat.csv,coleccion,Coleccion de GEE de la escena,texto,sin unidad,"LANDSAT/LT05, LE07, LC08, LC09 (C02/T1_L2)",sin faltantes
+lista_escenas_landsat.csv,escena,Identificador de la escena (system:index),texto,sin unidad,texto libre,sin faltantes
+lista_escenas_landsat.csv,fecha,Fecha de adquisicion,fecha,AAAA-MM-DD,2000-04-14 a 2026-12-18,sin faltantes
+lista_escenas_landsat.csv,nubosidad,Porcentaje de nubes de la escena (CLOUD_COVER),decimal,porcentaje,0 a menos de 20,sin faltantes
+puntos_muestreo.csv,anio,Anio del corte al que pertenece el punto,entero,anio,"2000, 2005, 2010, 2015, 2020, 2025",sin faltantes
+puntos_muestreo.csv,clase,Clase asignada al punto de referencia,texto,sin unidad,"urbano, vegetacion, agua, suelo",sin faltantes
+puntos_muestreo.csv,lon,Longitud del punto,decimal,grados (WGS84),"aprox. -70,2 a -69,9",sin faltantes
+puntos_muestreo.csv,lat,Latitud del punto,decimal,grados (WGS84),"aprox. -15,9 a -15,7",sin faltantes
+area_estudio.geojson,nombre,Nombre del poligono (perimetro_urbano o area_estudio_5km),texto,sin unidad,dos elementos,sin faltantes
+area_estudio.geojson,geometry,Poligono del perimetro urbano y su buffer de 5 km,GeoJSON,grados (WGS84),MultiPolygon y Polygon,sin faltantes
 datos/procesados/B5_datos_procesados.csv,variable,Nombre de la variable en formato largo,texto,sin unidad,"urbano_ha, vegetacion_ha, agua_ha, suelo_ha, ghsl_construido_ha, ndvi_medio, frac_vegetada, frac_agua, nivel_lago_m",sin faltantes
 datos/procesados/B5_datos_procesados.csv,anio,Anio de la observacion,entero,anio,2000 a 2026,sin faltantes
 datos/procesados/B5_datos_procesados.csv,valor,Valor de la variable,decimal,segun columna unidad,segun variable,sin faltantes

@@ -44,6 +44,7 @@ def preparar():
     sup = pd.read_csv(CRUDOS / 'superficie_por_clase.csv')
     ghsl = pd.read_csv(CRUDOS / 'ghsl_construido.csv')
     franja = pd.read_csv(CRUDOS / 'franja_riberena_ndvi_2000_2026.csv')
+    anillo = pd.read_csv(CRUDOS / 'urbano_franja_anillo.csv')
     dah = pd.read_csv(CRUDOS / 'dahiti_181.csv', sep=';', parse_dates=['datetime'])
     franja['anio'] = franja['anio'].astype(int)
 
@@ -59,6 +60,7 @@ def preparar():
         filas.append(largo)
 
     agregar(sup, ['urbano_ha', 'vegetacion_ha', 'agua_ha', 'suelo_ha'], 'ha', 'clasificacion Random Forest (GEE)')
+    agregar(anillo, ['urbano_franja_ha', 'urbano_anillo_ha'], 'ha', 'clasificacion Random Forest (GEE)')
     agregar(ghsl.rename(columns={'ghsl_ha': 'ghsl_construido_ha'}), ['ghsl_construido_ha'], 'ha', 'GHS-BUILT-S R2023A')
     agregar(franja, ['ndvi_medio'], 'adimensional', 'Landsat, compuesto de epoca seca')
     agregar(franja, ['frac_vegetada', 'frac_agua'], 'fraccion', 'Landsat, compuesto de epoca seca')
@@ -162,10 +164,13 @@ def analizar(wide):
     gh = wide.dropna(subset=['ghsl_construido_ha']).sort_values('anio')
     nv = wide.dropna(subset=['nivel_lago_m']).sort_values('anio')
     nd = wide.dropna(subset=['ndvi_medio']).sort_values('anio')
+    fr = wide.dropna(subset=['urbano_franja_ha']).sort_values('anio')
 
     tend = [
         tendencia(ur['anio'], ur['urbano_ha'], 'area urbana clasificada', 'ha'),
         tendencia(gh['anio'], gh['ghsl_construido_ha'], 'area construida GHSL', 'ha'),
+        tendencia(fr['anio'], fr['urbano_franja_ha'], 'area urbana en la franja de 500 m', 'ha'),
+        tendencia(fr['anio'], fr['urbano_anillo_ha'], 'area urbana en el anillo de 500 a 1000 m', 'ha'),
         tendencia(nv['anio'], nv['nivel_lago_m'], 'nivel del lago', 'm'),
         tendencia(nd['anio'], nd['ndvi_medio'], 'NDVI medio de la franja', 'indice'),
         tendencia(nd['anio'], nd['frac_vegetada'], 'fraccion vegetada de la franja', 'fraccion'),
@@ -205,8 +210,14 @@ def analizar(wide):
             tendencia(ur[~ur['anio'].isin([2015, 2025])]['anio'], ur[~ur['anio'].isin([2015, 2025])]['urbano_ha'], '', 'ha'))]
     con_base('area urbana clasificada', base, alt, 't')
 
+    f26 = fr[fr['anio'] <= 2025]
+    con_base('area urbana en la franja de 500 m', tend[2],
+             [('sin el corte 2026', tendencia(f26['anio'], f26['urbano_franja_ha'], '', 'ha'))], 't')
+    con_base('area urbana en el anillo de 500 a 1000 m', tend[3],
+             [('sin el corte 2026', tendencia(f26['anio'], f26['urbano_anillo_ha'], '', 'ha'))], 't')
+
     nv_ok = nv[nv['meses_nivel'] >= MIN_MESES]
-    con_base('nivel del lago', tend[2], [('solo anios con 9 o mas meses', tendencia(nv_ok['anio'], nv_ok['nivel_lago_m'], '', 'm'))], 't')
+    con_base('nivel del lago', tend[4], [('solo anios con 9 o mas meses', tendencia(nv_ok['anio'], nv_ok['nivel_lago_m'], '', 'm'))], 't')
 
     base_s = asoc[2]
     cx1, cy1 = diferencias(wide, 'ndvi_medio', solo_control=True)
@@ -231,6 +242,20 @@ def principal():
         sup[f'{col}_pct'] = sup[f'{col}_ha'] / sup['con_dato_ha'] * 100
     sup['cambio_urbano_vs_2000_pct'] = (sup['urbano_ha'] / sup.loc[0, 'urbano_ha'] - 1) * 100
     sup.round(4).to_csv(EVID / 'B5_superficies.csv', index=False)
+    tr = pd.read_csv(CRUDOS / 'transiciones_a_urbano_franja.csv')
+    tr = tr[['vegetacion_a_urbano_ha', 'suelo_a_urbano_ha', 'agua_a_urbano_ha']].iloc[0]
+    tr_df = pd.DataFrame({'origen': ['vegetacion', 'suelo', 'agua', 'total'],
+                          'ha_convertidas_a_urbano': list(tr.values) + [tr.sum()]})
+    tr_df['porcentaje'] = tr_df['ha_convertidas_a_urbano'] / tr.sum() * 100
+    tr_df.round(4).to_csv(EVID / 'B5_transiciones.csv', index=False)
+
+    esc = pd.read_csv(CRUDOS / 'lista_escenas_landsat.csv')
+    por = esc.groupby('coleccion').size().rename('escenas').reset_index()
+    por['porcentaje'] = por['escenas'] / len(esc) * 100
+    por.loc[len(por)] = ['total', len(esc), 100.0]
+    por.round(2).to_csv(EVID / 'B5_escenas_por_sensor.csv', index=False)
+    registrar('escenas', 'Conteo de escenas Landsat desde lista_escenas_landsat.csv', len(esc),
+              'La tesis reporta 608 en la version del 19-12-2026; el catalogo de GEE devolvio 615 el 24-12-2026')
     pd.DataFrame(bitacora).to_csv(EVID / 'B5_bitacora.csv', index=False)
 
     sello = {'ejecutado_en': datetime.now().astimezone().isoformat(timespec='seconds'), 'commit': commit()}

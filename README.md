@@ -10,7 +10,7 @@ Cuantificar la expansión urbana de Puno entre 2000 y 2026 y analizar su asociac
 
 | Carpeta o archivo | Contenido |
 | --- | --- |
-| datos/crudos/ | Exportaciones originales (Google Earth Engine, GHSL y DAHITI). No se editan |
+| datos/crudos/ | Exportaciones originales del 24-12-2026 (Google Earth Engine, GHSL y DAHITI), la lista de escenas, los puntos de muestreo y el área de estudio. No se editan |
 | datos/procesados/ | Salida del script de preparación |
 | codigo/clasificacion_gee.js | Clasificación en Google Earth Engine (requiere cuenta; no se ejecuta aquí) |
 | evidencias/ | Archivos B1 a B9 del examen y los scripts B5 y B6 |
@@ -27,7 +27,7 @@ pip install -r requirements.txt
 bash run_all.sh
 ```
 
-Con Python 3.13. Regenera los datos procesados, las tablas de resultados, la sensibilidad y las dos figuras. La semilla es 42.
+Con Python 3.13. Regenera los datos procesados, las tablas de resultados (tendencias, franja y anillo, transiciones, escenas por sensor), la sensibilidad y las dos figuras. La semilla es 42.
 
 ## Alcance
 
@@ -35,4 +35,4 @@ La clasificación de imágenes se hizo en Google Earth Engine y no se reproduce 
 
 ## Licencia
 
-Código bajo licencia MIT (archivo LICENSE). Los datos derivados deben citar a DAHITI (Schwatke et al., 2015), GHSL (Pesaresi y Politis, 2023) y Landsat (USGS/NASA).
+Código bajo licencia MIT (archivo LICENSE). Los datos derivados se publican bajo CC BY 4.0 y deben citar a DAHITI (Schwatke et al., 2015), GHSL (Pesaresi y Politis, 2023) y Landsat (USGS/NASA).
