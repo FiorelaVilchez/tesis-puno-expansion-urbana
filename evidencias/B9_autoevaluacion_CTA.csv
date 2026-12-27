@@ -1,7 +1,7 @@
-eje,nombre_asumido,estado,evidencia,observacion
+﻿eje,nombre_asumido,estado,evidencia,observacion
 E1,Pregunta y objetivos,Íntegro,README.md; evidencias/B4_diseno_experimental.md,Objetivos e hipótesis definidos
 E2,Antecedentes,Parcial,evidencias/B1_matriz_antecedentes.csv; evidencias/B1_estado_del_arte.md; evidencias/B1_verificacion.png; evidencias/B1_bitacora_busqueda.md; evidencias/B1_matriz_semana3.pdf,Verificacion en vivo hecha (2026-12-27); ecuaciones de B1-B5 recuperadas de la matriz de la Semana 3 (21/09/2026); faltan los recuentos de B3, B4 y B5
-E3,Datos y ética,Íntegro,evidencias/B3_hashes_crudos.txt; evidencias/B3_ficha_recoleccion.md; evidencias/B3_tasks_gee.png,Exportaciones del 2026-12-24 con hash; falta solo la fecha exacta de descarga de DAHITI
+E3,Datos y ética,Íntegro,evidencias/B3_hashes_crudos.txt; evidencias/B3_ficha_recoleccion.md; evidencias/B3_tasks_gee.png,Exportaciones del 2026-12-24 con hash; descarga de DAHITI del 2026-12-19; clave regenerada el 2026-12-27
 E4,Instrumento y protocolo,Parcial,evidencias/B2_validez_confiabilidad.md; evidencias/B4_exactitud_transcrita.csv; evidencias/B4_consola_gee_1.png,Exactitudes con captura de consola; sin muestra ciega independiente
 E5,Procesamiento,Íntegro,evidencias/B5_preparar_analizar.py; evidencias/B5_bitacora.csv,Reglas de anomalía declaradas antes del análisis
 E6,Análisis,Íntegro,evidencias/B5_resultados.csv; evidencias/B5_sensibilidad.csv,Reproducido en entorno limpio

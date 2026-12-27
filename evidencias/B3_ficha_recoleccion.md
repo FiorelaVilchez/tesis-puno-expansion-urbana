@@ -13,7 +13,7 @@ Todas las exportaciones de Google Earth Engine se realizaron el 24 de diciembre 
 | lista_escenas_landsat.csv | Colecciones Landsat C02 T1_L2 de GEE | Script 07_evidencias_examen (filtros del script de clasificacion) | 2026-12-24 | Fiorela Maryori Vilchez Copa (ejecutado con ayuda de la IA, ver B8_declaracion_IA.md) | 615 escenas |
 | puntos_muestreo.csv | Puntos de referencia propios | Script 07_evidencias_examen | 2026-12-24 | Idem | 1539 puntos |
 | area_estudio.geojson | Perimetro urbano y buffer de 5 km | Script 07_evidencias_examen | 2026-12-24 | Idem | 2 poligonos |
-| dahiti_181.csv | DAHITI (DGFI-TUM), objetivo 181 | Descarga con la API v2 desde Colab | Diciembre de 2026; ultima observacion del 2026-11-30 | Fiorela Maryori Vilchez Copa | 539 observaciones |
+| dahiti_181.csv | DAHITI (DGFI-TUM), objetivo 181 | Descarga con la API v2 desde Colab | 2026-12-19 (ultima descarga); ultima observacion del 2026-11-30 | Fiorela Maryori Vilchez Copa | 539 observaciones |
 
 ## Conteo de escenas
 
@@ -21,4 +21,4 @@ El informe del 19-12-2026 reporta 608 escenas (L5 107, L7 286, L8 159, L9 56). L
 
 ## Pendiente declarado
 
-La fecha exacta de la descarga de DAHITI no esta registrada; se indica solo el mes.
+La ultima descarga del conjunto de DAHITI se realizo el 2026-12-19, segun lo declarado por la estudiante.

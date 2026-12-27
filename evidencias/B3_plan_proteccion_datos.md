@@ -6,7 +6,7 @@ Ninguno. El dataset contiene imagenes satelitales de acceso publico resumidas en
 
 ## Credenciales
 
-La API de DAHITI requiere una clave personal. La clave no esta en el repositorio ni en los archivos de datos: el cuaderno la pide por teclado en cada ejecucion. Dado que la clave se compartio una vez en un chat durante el desarrollo del proyecto, se recomienda regenerarla en el portal de DAHITI antes de publicar el repositorio.
+La API de DAHITI requiere una clave personal. La clave no esta en el repositorio ni en los archivos de datos: el cuaderno la pide por teclado en cada ejecucion. Dado que la clave se compartio una vez en un chat durante el desarrollo del proyecto, la estudiante la regenero en el portal de DAHITI el 2026-12-27, antes de publicar el repositorio.
 
 ## Almacenamiento y respaldo
 
